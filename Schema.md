@@ -49,3 +49,5 @@ user1 and user2 pair is unique.
 | route_id     | integer   | foreign key, routes
 | date         | datetime  | time of run
 
+This table pertains to individual completed runs logged by a user, separate from created routes. 
+
