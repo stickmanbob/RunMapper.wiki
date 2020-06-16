@@ -10,19 +10,42 @@
 | password_digest  |   string   |   user's password digest, generated with BCrypt  |
 |  session_token  | string    |     unique session token    |
 
+username and session token are indexed and unique.
+
 ## **`Routes`**
 |  Column Name | Data Type | Details |
 |--------------|-----------|---------|
 | id           |integer    |primary key|
 | name         | string    | name of run|
 | description  |  text     | description of run |
-| creator_id   | integer   | user id of person who created route |
+| creator_id   | integer   | foreign key, users |
 | distance     | float     | length of run|
 | route_url    | string    | link to route data  
 
 ## **`Comments`**
+|  Column Name | Data Type | Details |
+|--------------|-----------|---------|
+| id           |integer    |primary key|
+| author_id    | integer   | foreign key, users|
+|commentable_id| integer   | foreign key, either posts or comments (polymorphic)
+| commentable_type| string | name of table comment belongs to
+| body         | text      | comment body
+
 
 ## **`Friends`**
+|  Column Name | Data Type | Details |
+|--------------|-----------|---------|
+| id           |integer    |primary key|
+| user1_id     | integer   | foreign key, first user
+|user2_id      | integer   | foreign key,second user
+
+user1 and user2 pair is unique.
 
 ## **`Runs`**
+|  Column Name | Data Type | Details |
+|--------------|-----------|---------|
+| id           |integer    |primary key|
+| user_id      | integer   | foreign key, users
+| route_id     | integer   | foreign key, routes
+| date         | datetime  | time of run
 
