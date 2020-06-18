@@ -1,0 +1,34 @@
+{  
+      entities:{ 
+         users:{
+                 id: 1
+                 username: "Bob"
+                 route_ids: [1]
+                 friend_ids: [2,4]
+                }  
+         routes:{
+                id:1,
+                name: "Horse Loop",
+                distance: 6.1,
+                description: "A hard 6 mile loop from
+                  the reservoir to the ridgeline and back",
+                creator_id: 1,
+                route_url: ""
+              }
+         
+          workouts:{
+                user_id: 1,
+                route_id: 1,
+                date: 04-06-2020,
+                time: 13:04:23,
+
+              }  
+          comments:{}
+
+    }
+
+    session {
+      user_id: 1
+    }
+
+}
