@@ -13,4 +13,16 @@ The following routes will render a different main component:
   * `Home`
 * `/login`
   * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/routes/create`
+  *`RouteCreator`
+* `/my_home/dashboard`
+  * `Dashboard`
+* `/routes/my_routes`
+  * `UserRoutes`
+* `/my_home/friends`
+  * `Friends`
+* ``
+  * ``
  
