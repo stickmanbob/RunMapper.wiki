@@ -41,7 +41,7 @@ username and session token are indexed and unique.
 
 user1 and user2 pair is unique.
 
-## **`Runs`**
+## **`Workouts`**
 |  Column Name | Data Type | Details |
 |--------------|-----------|---------|
 | id           |integer    |primary key|
