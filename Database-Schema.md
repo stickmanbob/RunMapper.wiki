@@ -20,7 +20,7 @@ username and session token are indexed and unique.
 | description  |  text     | description of run |
 | creator_id   | integer   | foreign key, users |
 | distance     | float     | length of run|
-| route_url    | string    | link to route data  
+| route_metadata   |  string   | serialized JSON that stores route waypoints and data  
 
 ## **`Comments`**
 |  Column Name | Data Type | Details |
