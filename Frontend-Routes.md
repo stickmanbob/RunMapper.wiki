@@ -24,7 +24,7 @@ The following routes will render a different main component:
 * `/my_home/friends`
   * `Friends`
 * `/profiles/:id`
-  *`Dashboard`
+  * `Dashboard`
 
 
  
