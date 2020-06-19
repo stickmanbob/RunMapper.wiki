@@ -16,7 +16,7 @@ The following routes will render a different main component:
 * `/signup`
   * `SessionForm`
 * `/routes/create`
-  *`RouteCreator`
+  * `RouteCreator`
 * `/my_home/dashboard`
   * `Dashboard`
 * `/routes/my_routes`
