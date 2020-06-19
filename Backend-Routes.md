@@ -17,6 +17,7 @@
 * `GET /routes/:id` - Retrieves data for particular run
 * `POST /routes/` - Adds a route to the database
 * `DELETE /routes/:id` - Deletes a route as long as `current_user` is owner of route
+* `PATCH /routes/:id` - Edit a route details
 
 ### **`Session`**
 * `POST /session` - Logs in a user
@@ -27,4 +28,5 @@
 * `DELETE /friends/:id` - Removes a friending between users
 ### **`Comments`**
 * `POST /comments` - Adds a comment to the database
-* `DELETE /comments` - Removes a comment from the database
+* `DELETE /comments/:id` - Removes a comment from the database
+* `PATCH /comments/:id` - Edits a comment
