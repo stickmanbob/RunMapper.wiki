@@ -6,18 +6,25 @@
 
 ## API Endpoints
 
-### **`users`**
-*`GET /users/:id` - Retrieves data for a particular user (:id)
-  * UsersController#show
+### **`Users`**
+* `GET /users/:id` - Retrieves data for a particular user (:id)
+  
 * `POST /users`
-  * UsersController#create
-* `DELETE /users/:id` - Deletes an account, but only if it is the currently logged in user's
-  *UsersController#destroy
+  
+* `DELETE /users/:id` - Deletes an account, but only if it belongs to the `current_user`
 
 ### **`Routes`**
+* `GET /routes/:id` - Retrieves data for particular run
+* `POST /routes/` - Adds a route to the database
+* `DELETE /routes/:id` - Deletes a route as long as `current_user` is owner of route
 
-### **``**
+### **`Session`**
+* `POST /session` - Logs in a user
+* `DELETE /session` - Ends a session and logs out current user
 
-### **``**
-
-### **``**
+### **`Friends`**
+* `POST /friends` - Adds a friending between users
+* `DELETE /friends/:id` - Removes a friending between users
+### **`Comments`**
+* `POST /comments` - Adds a comment to the database
+* `DELETE /comments` - Removes a comment from the database
