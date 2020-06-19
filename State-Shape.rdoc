@@ -43,8 +43,8 @@
 
     }
 
-    session {
-      user_id: 1
-    }
+    session: {
+              id: 1
+             }
 
 }
