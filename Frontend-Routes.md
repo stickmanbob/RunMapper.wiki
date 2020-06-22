@@ -23,6 +23,8 @@ The following routes will render a different main component:
   * `UserRoutes`
 * `/my_home/friends`
   * `Friends`
+* `/my_home/friends/find`
+  * `FriendsSearch`
 * `/profiles/:id`
   * `Dashboard`
 
