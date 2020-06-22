@@ -3,9 +3,11 @@
          users:{ 
                   1:{
                      id: 1
-                     username: "Bob"
-                     route_ids: [1]
-                     friend_ids: [2,4]
+                     email: "bob1234@gmail.com",
+                     fname: "Bob",
+                     lname: "Jones", 
+                     route_ids: [1],
+                     friend_ids: [2,4],
                    }
                 }  
          routes:{
