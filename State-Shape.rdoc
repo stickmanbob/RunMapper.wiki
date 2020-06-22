@@ -55,6 +55,8 @@
              }
 
     errors: {
-             session: []
+             session: {
+                     fname:["can't be blank"]
+                      }
             }
 }
