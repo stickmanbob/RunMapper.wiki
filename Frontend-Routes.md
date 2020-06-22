@@ -12,9 +12,9 @@ The following routes will render a different main component:
 * `/`
   * `Home`
 * `/login`
-  * `SessionForm`
+  * `LoginForm`
 * `/signup`
-  * `SessionForm`
+  * `SignUpForm`
 * `/routes/create`
   * `RouteCreator`
 * `/my_home/dashboard`
