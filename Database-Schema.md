@@ -6,9 +6,11 @@
 |  Column Name | Data Type | Details |
 |--------------|-----------|---------|
 | id|integer|primary key
-| username | string| user's unique username   |
-| password_digest  |   string   |   user's password digest, generated with BCrypt  |
-|  session_token  | string    |     unique session token    |
+| email | string| user's unique email, null: false
+|first_name| string | user's first name, null:false
+| last_name| string| user's last name, null: false
+| password_digest  |   string   |   user's password digest, generated with BCrypt. Null:false |
+|  session_token  | string    |     unique session token. Null:false   |
 
 username and session token are indexed and unique.
 
