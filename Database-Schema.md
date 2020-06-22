@@ -7,8 +7,8 @@
 |--------------|-----------|---------|
 | id|integer|primary key
 | email | string| user's unique email, null: false
-|first_name| string | user's first name, null:false
-| last_name| string| user's last name, null: false
+|fname| string | user's first name, null:false
+| lname| string| user's last name, null: false
 | password_digest  |   string   |   user's password digest, generated with BCrypt. Null:false |
 |  session_token  | string    |     unique session token. Null:false   |
 
