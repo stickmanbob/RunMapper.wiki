@@ -52,4 +52,7 @@
               id: 1
              }
 
+    errors: {
+             session: []
+            }
 }
