@@ -9,8 +9,8 @@
 | email | string| user's unique email, null: false
 |fname| string | user's first name, null:false
 | lname| string| user's last name, null: false
-| password_digest  |   string   |   user's password digest, generated with BCrypt. Null:false |
-|  session_token  | string    |     unique session token. Null:false   |
+| password_digest  |   string   |   User's password digest, generated with BCrypt. null:false |
+|  session_token  | string    |     Unique session token, null:false   |
 
 * username and session_token are indexed and unique.
 * Each user has_many `routes`, `workouts`, `friends`, and `comments`
