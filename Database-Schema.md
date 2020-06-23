@@ -15,7 +15,7 @@
 * username and session_token are indexed and unique.
 * Each user has_many `routes`, `workouts`, `friends`, and `comments`
 
-## **`Routes`**
+## **`routes`**
 |  Column Name | Data Type | Details |
 |--------------|-----------|---------|
 | id           |integer    |Primary key|
@@ -26,7 +26,7 @@
 | route_metadata   |  string   | serialized JSON that stores route waypoints and data  
 * `creator_id` references `users`
 
-## **`Comments`**
+## **`comments`**
 |  Column Name | Data Type | Details |
 |--------------|-----------|---------|
 | id           |integer    |primary key|
@@ -38,7 +38,7 @@
 * `author_id` references `users`
 * `commentable_id` and `commentable_type` can reference `routes`, `workouts`, or `comments`
 
-## **`Friends`**
+## **`friends`**
 |  Column Name | Data Type | Details |
 |--------------|-----------|---------|
 | id           |integer    |primary key|
@@ -47,7 +47,7 @@
 
 * user1 and user2 pair is indexed and unique
 
-## **`Workouts`**
+## **`workouts`**
 |  Column Name | Data Type | Details |
 |--------------|-----------|---------|
 | id           |integer    |primary key|
