@@ -20,10 +20,12 @@
 |--------------|-----------|---------|
 | id           |integer    |Primary key|
 | name         | string    | Name of run, null:false|
-| description  |  text     | Description of run, null:false |
+| description  |  text     | Description of run |
 | creator_id   | integer   | Null:false|
-| distance     | float     | Length of run in miles, null:false|
-| route_metadata   |  string   | serialized JSON that stores route waypoints and data  
+| distance     | float     | Length of run in meters, null:false|
+| route_data   |  string   | Serialized JSON that stores route waypoint coordinates, null:false
+| image_url    | string    | Url for static google maps request
+
 * `creator_id` references `users`
 
 ## **`comments`**
