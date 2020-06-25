@@ -17,6 +17,7 @@
                  1: {
                     id:1,
                     name: "Horse Loop",
+                    imageUrl: "sample_url"
                     distance: 6.1,
                     description: "A hard 6 mile loop from the reservoir to the ridgeline and back",
                     creatorId: 1,
