@@ -21,6 +21,8 @@ The following routes will render a different main component:
   * `Dashboard`
 * `/routes/my_routes`
   * `UserRoutes`
+* `/routes/view`
+  * `RouteShow`
 * `/my_home/friends`
   * `Friends`
 * `/my_home/friends/find`
