@@ -20,12 +20,10 @@
                     distance: 6.1,
                     description: "A hard 6 mile loop from the reservoir to the ridgeline and back",
                     creatorId: 1,
-                    routeMetadata: { 
-                        waypoints: [ {lat:xxx, lng:xxx}, 
-                                      {lat:xxx, lng:xxx}, 
-                                     {lat:xxx, lng:xxx}
-                                     ]
-                                   }
+                    routeData:  [ {lat:xxx, lng:xxx}, 
+                                  {lat:xxx, lng:xxx}, 
+                                  {lat:xxx, lng:xxx}
+                                ]          
                  }
               },
          
