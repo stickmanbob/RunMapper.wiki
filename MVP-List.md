@@ -17,16 +17,20 @@ Allows creation, saving, and sharing of running routes using the google maps API
   * Data about the route is automatically generated, such as distance
   * Routes are saved to the user's profile for later reference and sharing
 
-## 4. Friending (06/26/2020)
-  * Users can friend other Users
-  * Friending allows sharing of private routes and logged runs
+## 4. Workouts (06/29/2020)
+  * Users can log workouts based on their routes
+  * Workouts track duration and calculate average pace (min/mile)
 
-## 5. Comments on runs (06/27/2020)
-  * Friends can comment on each other's routes and runs
+## 5. Search for routes (07/02/2020)
+  * Users can search for routes by name and location
+  * Can set the privacy of your routes to public or private
+  * Can log workouts based on other user's routes
+  * Can save other user created routes as bookmarks
+  * Bonus: can specify type of activity on route creation and search by type
 
-## 6. Dashboard that tracks completed runs (06/29/2020)
+## 6. Dashboard that tracks completed runs (07/01/2020)
   * Each User has an easy to view dashboard that tracks their runs and stats
-  * Friends can see other friends' dashboards
+
 
 ## 7. Production ReadMe
 
