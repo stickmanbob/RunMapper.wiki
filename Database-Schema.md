@@ -40,14 +40,6 @@
 * `author_id` references `users`
 * `commentable_id` and `commentable_type` can reference `routes`, `workouts`, or `comments`
 
-## **`friends`**
-|  Column Name | Data Type | Details |
-|--------------|-----------|---------|
-| id           |integer    |primary key|
-| user1_id     | integer   | foreign key, first user
-|user2_id      | integer   | foreign key,second user
-
-* user1 and user2 pair is indexed and unique
 
 ## **`workouts`**
 |  Column Name | Data Type | Details |
@@ -55,10 +47,18 @@
 | id           |integer    |primary key|
 | user_id      | integer   | foreign key, users
 | route_id     | integer   | foreign key, routes
-| date         | datetime  | time of run
+| start_datetime| datetime | time of activity, null:false
+| duration     | integer   | duration of activity in seconds, null:false
+| activity     | string    | workout type, see note below; null:false
+| notes        | text      | notes, can be null 
 
 * `user_id` references `users`
 * `route_id` references `routes`
+* activity can be of type:
+  * "Run"
+  * "Bike Ride"
+  * "Walk"
+  * "Hike"
 
  
 
