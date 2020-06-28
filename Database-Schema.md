@@ -28,7 +28,7 @@
 | image_url    | string    | Url for static google maps request
 
 * `creator_id` references `users`
-* activity can be of type:
+* activity is indexed and can be of type:
   * "Run"
   * "Bike Ride"
   * "Walk"
