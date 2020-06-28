@@ -33,6 +33,7 @@
   * "Bike Ride"
   * "Walk"
   * "Hike"
+  * "Other"
 
 ## **`comments`**
 |  Column Name | Data Type | Details |
@@ -65,6 +66,7 @@
   * "Bike Ride"
   * "Walk"
   * "Hike"
+  * "Other"
 
  
 
