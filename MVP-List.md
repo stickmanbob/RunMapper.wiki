@@ -28,7 +28,7 @@ Allows creation, saving, and sharing of running routes using the google maps API
   * Can save other user created routes as bookmarks
   * Bonus: can specify type of activity on route creation and search by type
 
-## 6. Dashboard that tracks completed runs (07/01/2020)
+## 6. Dashboard that tracks completed runs (07/02/2020)
   * Each User has an easy to view dashboard that tracks their runs and stats
 
 
