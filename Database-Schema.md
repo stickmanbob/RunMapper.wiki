@@ -19,14 +19,20 @@
 |  Column Name | Data Type | Details |
 |--------------|-----------|---------|
 | id           |integer    |Primary key|
-| name         | string    | Name of run, null:false|
-| description  |  text     | Description of run |
+| name         | string    | Name of route, null:false|
+| activity     | string    | Activity type, null:false
+| description  |  text     | Description of route |
 | creator_id   | integer   | Null:false|
 | distance     | float     | Length of run in meters, null:false|
 | route_data   |  string   | Serialized JSON that stores route waypoint coordinates, null:false
 | image_url    | string    | Url for static google maps request
 
 * `creator_id` references `users`
+* activity can be of type:
+  * "Run"
+  * "Bike Ride"
+  * "Walk"
+  * "Hike"
 
 ## **`comments`**
 |  Column Name | Data Type | Details |
