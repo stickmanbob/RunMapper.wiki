@@ -51,6 +51,8 @@
     errors: {
         session: {
             fname: ["can't be blank"]
-        }
+        },
+        routes: {},
+        workouts: {}
     }
 } 
