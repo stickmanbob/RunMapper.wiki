@@ -17,18 +17,13 @@ The following routes will render a different main component:
   * `SignUpForm`
 * `/routes/create`
   * `RouteCreator`
-* `/my_home/dashboard`
-  * `Dashboard`
-* `/routes/my_routes`
-  * `UserRoutes`
-* `/routes/view`
+* `/my_home/my_home/rw_dashboard`
+  * `RWDashboard`
+* `/routes/:routeId`
   * `RouteShow`
-* `/my_home/friends`
-  * `Friends`
-* `/my_home/friends/find`
-  * `FriendsSearch`
-* `/profiles/:id`
-  * `Dashboard`
+* `/workouts/new`
+  * `NewWorkout`
+
 
 
  
