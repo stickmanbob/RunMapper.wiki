@@ -52,6 +52,7 @@
 |  Column Name | Data Type | Details |
 |--------------|-----------|---------|
 | id           |integer    |primary key|
+| name         | string    | can be null
 | user_id      | integer   | foreign key, users
 | route_id     | integer   | foreign key, routes
 | start_datetime| datetime | time of activity, null:false
