@@ -29,12 +29,7 @@
               },
          
           workouts:{ 
-                     1:{
-                         userId: 1,
-                         routeId: 1,
-                         date: 04-06-2020,
-                         time: 13:04:23,
-                        }
+                 
                   },  
           comments:{ 
                      routes:{
