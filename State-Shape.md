@@ -1,58 +1,21 @@
 ```javascript 
-{  
-    entities:{ 
-        
-        users:{ 
-            
-                1:{
-                     id: 1,
-                     email: "bob1234@gmail.com",
-                     fname: "Bob",
-                     lname: "Jones", 
-                   }
-                },  
-
-         routes:{
-
-                 1: {
-                    id:1,
-                    name: "Horse Loop",
-                    imageUrl: "sample_url",
-                    distance: 6.1,
-                    description: "A hard 6 mile loop from the reservoir to the ridgeline and back",
-                    creatorId: 1,
-                    routeData:  [ {lat:xxx, lng:xxx}, 
-                                  {lat:xxx, lng:xxx}, 
-                                  {lat:xxx, lng:xxx}
-                                ]          
-                 }
-              },
-         
-          workouts:{ 
-                 
-                  },  
-          comments:{ 
-                     routes:{
-                             commentableId: 1
-                             commentableType: "route"
-                             authorId: 2
-                             body: "This was a really hard run! Thanks for sharing!"
-                             }
-                     workouts: {}
-                     replies: {}
-                   }
- 
-
-    },
-
-    session: {
-        currentUser: 1
+{
+    entities: {
+        routes: {  },
+        users: { },
+        workouts: { },
     },
     errors: {
-        session: {
-            fname: ["can't be blank"]
-        },
-        routes: {},
-        workouts: {}
-    }
+        routes: { },
+        session: { },
+        workouts: { },
+    },
+    session: {
+        currentUser: 15
+    },
+    ui: {
+        buttons: { }
+        modal: null
+    },
+
 } 
