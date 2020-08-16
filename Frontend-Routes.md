@@ -17,12 +17,15 @@ The following routes will render a different main component:
   * `SignUpForm`
 * `/routes/create`
   * `RouteCreator`
-* `/my_home/my_home/rw_dashboard`
+* `/my_home/rw_dashboard`
   * `RWDashboard`
+* `/my_home/account_settings`
+  * `UserSettings`
 * `/routes/:routeId`
   * `RouteShow`
 * `/workouts/new`
   * `NewWorkout`
+
 
 
 
