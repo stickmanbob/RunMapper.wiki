@@ -14,6 +14,7 @@
 
 * username and session_token are indexed and unique.
 * Each user has_many `routes`, `workouts`, `friends`, and `comments`
+* Each user has_one_attached `profile_picture` (Optional)
 
 ## **`routes`**
 |  Column Name | Data Type | Details |
